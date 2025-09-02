@@ -4,7 +4,7 @@ A modern, responsive e-commerce application built with React, TypeScript, Tailwi
 
 ## 🚀 Live Demo
 
-**Deployed Application**: https://tecopos-test-three.vercel.app/
+**Deployed Application**: https://tecopos-test-shop.vercel.app/
 
 ## 📋 Prerequisites
 
@@ -18,7 +18,7 @@ Before running this project locally, make sure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/giovanni9906/daily-cart-deal.git
+git clone https://github.com/giovanni9906/tecopos_test.git
 cd techstore
 ```
 
@@ -143,4 +143,3 @@ The application features a carefully crafted design system with:
 
 ---
 
-**Built with ❤️ for the React community**
